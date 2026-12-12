@@ -1,8 +1,8 @@
-![Spectral Image](https://raw.githubusercontent.com/FIN-DSP/findsp/main/images/spectral/spectral-3-cropped.png)
+![Spectral Image](https://raw.githubusercontent.com/FIN-DSP/FIN-DSP/main/images/spectral/spectral-3-cropped.png)
 
-# FINDSP
+# FIN-DSP
 
-FINDSP is the **Linux audio and software development front** for in-house systems running on **CTP-EOS Linux**. <a href="https://www.linkedin.com/showcase/ctp-eos" target="_blank">CTP-EOS</a> is our primary platform for creating, experimenting with, and distributing audio software that spans open collaboration to private and commercial releases. CTP-EOS isn't just Linux—***"CTP-EOS™ is the Conscious OS!"*** FINDSP is the audio gateway to the C-domain.
+FIN-DSP is the **Linux audio and software development front** for in-house systems running on **CTP-EOS Linux**. <a href="https://www.linkedin.com/showcase/ctp-eos" target="_blank">CTP-EOS</a> is our primary platform for creating, experimenting with, and distributing audio software that spans open collaboration to private and commercial releases. CTP-EOS isn't just Linux—***"CTP-EOS™ is the Conscious OS!"*** FIN-DSP is the audio gateway to the C-domain.
 
 ---
 
@@ -11,16 +11,16 @@ FINDSP is the **Linux audio and software development front** for in-house system
 We are focused on **truly mind-bending and mind-warping audio applications**.  
 
 - Our software is designed to **affect the consciousness of the artists using it, their audiences downstream, and everyone participating in the CTP / CTP-EOS ecosystem**.
-- FINDSP is plugged into the **[CTPSci Sciences](https://linkedin.com/company/ctp-energy)** the post-quantum / post-physics sciences of consciousness from the C-domain, and our work reflects that connection.  
+- FIN-DSP is plugged into the **[CTPSci Sciences](https://linkedin.com/company/ctp-energy)** the post-quantum / post-physics sciences of consciousness from the C-domain, and our work reflects that connection.  
 - Experimentation and prototyping remain central, but all projects are aligned with **system-level audio innovation** and the broader **CTP-EOS platform**.
-- Note: all FINDSP software is originally developed on Linux.
-- Future FINDSP releases will be available on most major platforms, though our brand identity is *Linux-centric*.
+- Note: all FIN-DSP software is originally developed on Linux.
+- Future FIN-DSP releases will be available on most major platforms, though our brand identity is *Linux-centric*.
 
 ---
 
 ## Musical Context & Creative Alignment
 
-FINDSP works at the intersection of **cutting-edge music, experimental sound, and cross-domain consciousness**. Our tools and projects are tailored for creators exploring:
+FIN-DSP works at the intersection of **cutting-edge music, experimental sound, and cross-domain consciousness**. Our tools and projects are tailored for creators exploring:
 
 - **[Algorave](https://en.wikipedia.org/wiki/Algorave) & generative electronic**  
 - **[Ambient](https://en.wikipedia.org/wiki/Ambient_music) & [Dark Ambient](https://en.wikipedia.org/wiki/Dark_ambient) textures**  
@@ -33,7 +33,7 @@ We aim to **hook artists and audiences** in these communities, providing softwar
 
 ## Tech Stack & Common Tools
 
-Developers working with FINDSP are expected to be familiar with:
+Developers working with FIN-DSP are expected to be familiar with:
 
 - **[JUCE](https://juce.com/)** – Producer framework for modular and cross-platform audio applications  
 - **[Cabbage](https://cabbageaudio.com/)** – for VST and audio plugin development  
@@ -54,7 +54,7 @@ Do you need **clear, professional, AI-assisted documentation** for complex techn
 
 So do we! All the time!
 
-FINDSP documentation, specifications, and public explainers are authored and structured using **Gamma**, an AI-powered documentation and presentation platform that excels at turning dense material into readable, well-organized outputs.
+FIN-DSP documentation, specifications, and public explainers are authored and structured using **Gamma**, an AI-powered documentation and presentation platform that excels at turning dense material into readable, well-organized outputs.
 
 ### 👉 Join Gamma (Free or Paid)
 You can join Gamma using our referral link:
@@ -65,9 +65,9 @@ You can join Gamma using our referral link:
 - **Free account** — includes starter AI credits (enough to explore and contribute)
 - **Paid plans** — offer higher monthly AI credit limits and advanced features for sustained documentation work
 
-Using this link helps support ongoing **FINDSP documentation and knowledge infrastructure** by increasing our available AI credits — at no cost to you if you stay on the free tier.
+Using this link helps support ongoing **FIN-DSP documentation and knowledge infrastructure** by increasing our available AI credits — at no cost to you if you stay on the free tier.
 
-> If you’re collaborating, contributing, or building alongside FINDSP, this is the same toolchain we use internally.
+> If you’re collaborating, contributing, or building alongside FIN-DSP, this is the same toolchain we use internally.
 
 ---
 
@@ -79,13 +79,13 @@ Our releases span multiple models:
 - Freeware / donationware  
 - Full commercial audio software  
 
-While fully supportive of open-source collaboration via the FINDSP Audio Group (FINDSPAG), FINDSP retains internal control over it's own internal select projects, ensuring alignment with **CTP-EOS Linux** systems, where applicable and especially where our own interally developed software and licensing issues are concered.
+While fully supportive of open-source collaboration via the FIN-DSP Audio Group (FIN-DSPAG), FIN-DSP retains internal control over it's own internal select projects, ensuring alignment with **CTP-EOS Linux** systems, where applicable and especially where our own interally developed software and licensing issues are concered.
 
 ---
 
-## FINDSP Audio Group (FINDSPAG)
+## FIN-DSP Audio Group (FIN-DSPAG)
 
-**[<a href="https://github.com/FINDSP-Audio-Group" target="_blank">FINDSP Audio Group (FINDSPAG)</a>](https://github.com/FINDSP-Audio-Group)** is a federation of developers, engineers, and audio innovators collaborating under the CTP umbrella. Think of it as a **hub where contributions, projects, and tools are organized, listed, and easily discoverable**.  
+**[<a href="https://github.com/FIN-DSP-Audio-Group" target="_blank">FIN-DSP Audio Group (FIN-DSPAG)</a>](https://github.com/FIN-DSP-Audio-Group)** is a federation of developers, engineers, and audio innovators collaborating under the CTP umbrella. Think of it as a **hub where contributions, projects, and tools are organized, listed, and easily discoverable**.  
 
 We focus on **audio technology, music software, and hardware integration**, building everything from **chiptune sequencers and modular synth editors to legacy sampler modernization tools**.   
 
@@ -150,7 +150,7 @@ We are looking for **developers and enthusiasts** to help realize this Linux por
 
 ## Links
 
-- [FINDSP: PlayerPro Project Repository](https://github.com/FIN-DSP/PlayerPRO)
+- [FIN-DSP: PlayerPro Project Repository](https://github.com/FIN-DSP/PlayerPRO)
 
 
 Linux support has been added, but the makefile is bare-bones and plug-ins are currently not being built.  
