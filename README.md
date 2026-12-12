@@ -1,4 +1,4 @@
-![Spectral Image](https://raw.githubusercontent.com/findsp/findsp/main/images/spectral/spectral-3-cropped.png)
+![Spectral Image](https://raw.githubusercontent.com/FIN-DSP/findsp/main/images/spectral/spectral-3-cropped.png)
 
 # FINDSP
 
@@ -104,17 +104,17 @@ Designed to expand perception, influence consciousness, and explore **cross-doma
 
 ## Tutka 1.1.3 – Modern CTP-EOS/Debian/Arch/Linux MIDI Tracker 🐉    
 
-![Tutka Screenshot](https://raw.githubusercontent.com/findsp/tutka/main/images/tutka_screenshot.png)
+![Tutka Screenshot](https://raw.githubusercontent.com/FIN-DSP/tutka/main/images/tutka_screenshot.png)
 
 ### About the Project
 
-Revitalized for 2026, <a href="https://github.com/findsp/tutka" target="_blank">Tutka</a> is a lightweight, **MIDI-only tracker sequencer** designed for GNU/Linux (Debian 13+ tested, Mac OS X source available). With full support for Tutka and OctaMED song formats, plus standard MIDI, it seamlessly integrates with hardware synths or software via ALSA/JACK/PipeWire. This release adds a ready-to-run binary, modern Qt5 compatibility, and streamlined build paths, making it **the fastest way to sequence retro-inspired music on modern systems**.
+Revitalized for 2026, <a href="https://github.com/FIN-DSP/tutka" target="_blank">Tutka</a> is a lightweight, **MIDI-only tracker sequencer** designed for GNU/Linux (Debian 13+ tested, Mac OS X source available). With full support for Tutka and OctaMED song formats, plus standard MIDI, it seamlessly integrates with hardware synths or software via ALSA/JACK/PipeWire. This release adds a ready-to-run binary, modern Qt5 compatibility, and streamlined build paths, making it **the fastest way to sequence retro-inspired music on modern systems**.
 
 ---
 
 ## PlayerPRO Linux Port
 
-![PlayerPRO Screenshot](https://raw.githubusercontent.com/findsp/PlayerPRO/master/images/1.jpeg)
+![PlayerPRO Screenshot](https://raw.githubusercontent.com/FIN-DSP/PlayerPRO/master/images/1.jpeg)
 
 ### About the Project
 
@@ -127,7 +127,7 @@ We are actively working to bring **PlayerPRO to Linux**, with the following goal
 - Full Linux compatibility with **all original PlayerPRO plugins**  
 - Possible inclusion of SDK or resources for developers to create additional plugins  
 
-![PlayerPRO Mixer Screenshot - to add plugins](https://raw.githubusercontent.com/findsp/PlayerPRO/master/images/1%20(4).jpeg)
+![PlayerPRO Mixer Screenshot - to add plugins](https://raw.githubusercontent.com/FIN-DSP/PlayerPRO/master/images/1%20(4).jpeg)
 
 ## See it in Action
 
@@ -150,7 +150,7 @@ We are looking for **developers and enthusiasts** to help realize this Linux por
 
 ## Links
 
-- [FINDSP: PlayerPro Project Repository](https://github.com/findsp/PlayerPRO)
+- [FINDSP: PlayerPro Project Repository](https://github.com/FIN-DSP/PlayerPRO)
 
 
 Linux support has been added, but the makefile is bare-bones and plug-ins are currently not being built.  
